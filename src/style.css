@@ -1,0 +1,45 @@
+/* QUESTION: Which colors will I repeatedly use
+   throughout my website?
+
+   ANSWER: Define them as global CSS variables. */
+
+:root {
+  --primary-color: #182b40;
+  --accent-color: #b49a67;
+  --accent-dark: #806235;
+  --background-color: #f8f7f4;
+  --text-color: #646b73;
+  --white: #ffffff;
+  --border-color: #e2e2e2;
+  --light-text: #d5dce5;
+}
+
+/* QUESTION: How do I make element sizing predictable? */
+
+* {
+  box-sizing: border-box;
+}
+
+/* QUESTION: How do I remove default browser spacing
+   and establish my website's default appearance? */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+/* QUESTION: How do I make my application fill the screen? */
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* QUESTION: How do I smoothly scroll between sections? */
+
+html {
+  scroll-behavior: smooth;
+}
